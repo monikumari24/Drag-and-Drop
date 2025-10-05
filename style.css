@@ -1,0 +1,52 @@
+body{
+  background-color: rgb(242, 198, 198);
+}
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#drop-area{
+    width: 400px;
+    height: 260px;
+    padding: 30px;
+    background-color: aliceblue;
+    text-align: center;
+    border-radius: 20px;
+}
+#image-view{
+   width: 100%;
+    height: 98%;
+      border-radius: 10px;
+      background:blanchedalmond ;
+      background-position: center;
+      background-size: cover;
+      box-shadow: 10px 2px (rgba(0, 0, 0, 0.448));
+
+}
+
+#image-view img{
+    width: 150px;
+margin-top: 15px;
+}
+
+#image-view p{
+    display: block;
+    font-size: 20px;
+    color: blue;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+} */
+
+ .upload-section, .feedback-section {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+} 
